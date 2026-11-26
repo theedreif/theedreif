@@ -48,7 +48,9 @@ I design learning and decision systems for the point where plans meet reality—
 
 ### ED REIF — BOOKS & AUTHOR PROFILE
 
-**NEW — [16 audiobook listings: 14 ElevenReader + 2 Audible](AUDIOBOOKS.md)** — Includes *Who Wants to Be a Time Millionaire* and *Charting Love (Book 1)* on Audible/Amazon. Running times are included where supplied. [Browse the public listening catalogue](https://theedreif.github.io/theedreif/audiobooks/).
+**PUBLISHING NEWS — November 26, 2026: Seven audiobooks released into the wild on Audible!** Ed Reif also performed the voiceovers and narration (credited as Ed Reif or Edward Reif). Nine Audible titles now sit alongside 14 ElevenReader listings, for **23 platform listings** in total, including overlapping editions. [Explore all audiobooks](AUDIOBOOKS.md) · [Public listening catalogue](https://theedreif.github.io/theedreif/audiobooks/#audible-news) · [Find Ed Reif on Audible](https://www.audible.com/search?searchAuthor=Ed+Reif).
+
+> I wrote the words. I lived the stories. Now you can hear them in my voice.
 
 **NEW — [HOTEL @NYWARE: The World Was Our Address](https://www.amazon.com/dp/B0HQWK8L88/)** — The blog-to-book memoir is on Amazon.
 
