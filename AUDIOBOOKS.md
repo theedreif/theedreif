@@ -1,4 +1,8 @@
-# Ed Reif — Audiobooks & New Books
+# The Listening Room — Ed Reif Audiobook Catalogue
+
+**From High Seas to High Stakes.**
+
+*Read the books. Hear the stories. Rewire your thinking.*
 
 23 audiobook listings across two platforms: 14 on ElevenReader and 9 on Audible/Amazon. Some works appear on both platforms. Running times are listed where supplied; links lead to the corresponding listing where available.
 
@@ -29,21 +33,21 @@ From Afghanistan and robotic warfare to probability, poker, remote-island life a
 
 ## Audible editions — nine titles
 
-| # | Audiobook | Narrator | Release |
-|---:|---|---|---|
-| 15 | [Who Wants to Be a Time Millionaire](https://www.amazon.com/Who-Wants-Time-Millionaire-Inspirational/dp/B0FJNL5PW1) | Edward Reif | Previously released |
-| 16 | [Charting Love (Book 1)](https://www.amazon.com/gp/product/B0FJBHN4BZ) | Edward Reif | Previously released |
-| 17 | MAHA — Make America Happy Again | Ed Reif | November 26, 2026 |
-| 18 | When Things Start to Buffer — The 404 Protocol | Ed Reif | November 26, 2026 |
-| 19 | Luck Is Probability Taken Personally: Fooled by Randomness | Edward Reif | November 26, 2026 |
-| 20 | Share Fair Isle — The Geography of Bliss | Edward Reif | November 26, 2026 |
-| 21 | No One Trains for This: The Birth of the Robotic Warfare Specialist | Ed Reif | November 26, 2026 |
-| 22 | We Speak English or People Die — Teachers at War | Ed Reif | November 26, 2026 |
-| 23 | What to Expect When You Are Expecting Drones | Ed Reif | November 26, 2026 |
+| # | Audiobook | Audible ASIN | Author(s) | Narrator | Release |
+|---:|---|---|---|---|---|
+| 15 | [Who Wants to Be a Time Millionaire?](https://www.audible.com/pd/B0FJNZ4ZQ1) | B0FJNZ4ZQ1 | Ed Reif | Edward Reif | Previously released |
+| 16 | [Charting Love — Sarah and Ed's Nautical Journey: A Life at Sea](https://www.audible.com/pd/B0FJBH5KX7) | B0FJBH5KX7 | Ed Reif | Edward Reif | Previously released |
+| 17 | [MAHA Make America Happy Again](https://www.audible.com/pd/B0HSYPXRSC) | B0HSYPXRSC | Ed Reif | Ed Reif | November 26, 2026 |
+| 18 | [When Things Start To Buffer — The 404 Protocol](https://www.audible.com/pd/B0HSYPJT61) | B0HSYPJT61 | Ed Reif | Ed Reif | November 26, 2026 |
+| 19 | [Luck Is Probability Taken Personally: Fooled By Randomness](https://www.audible.com/pd/B0HSYMDRNN) | B0HSYMDRNN | Ed Reif | Edward Reif | November 26, 2026 |
+| 20 | [Share Fair Isle — The Geography of Bliss: We were living on Britain's most remote inhabited Island with our dog Skyelark during The Global Pandemic](https://www.audible.com/pd/B0HSYLFMNW) | B0HSYLFMNW | Ed Reif, Sarah Kennedy | Edward Reif | November 26, 2026 |
+| 21 | [No One Trains For This: The Birth of The Robotic Warfare Specialist](https://www.audible.com/pd/B0HSYHYPY9) | B0HSYHYPY9 | Ed Reif | Ed Reif | November 26, 2026 |
+| 22 | [We Speak English Or People Die — Teachers At War: From Cruise Ships To Cruise Missiles](https://www.audible.com/pd/B0HSYHXPDD) | B0HSYHXPDD | Ed Reif | Ed Reif | November 26, 2026 |
+| 23 | [What To Expect When You Are Expecting Drones: The Birth Of The Robotic Warfare Specialist](https://www.audible.com/pd/B0HSYGKZHS) | B0HSYGKZHS | Ed Reif | Ed Reif | November 26, 2026 |
 
 [Find Ed Reif on Audible](https://www.audible.com/search?searchAuthor=Ed+Reif) · [Find Edward Reif on Audible](https://www.audible.com/search?searchNarrator=Edward+Reif)
 
-*The Audible edition of Charting Love (Book 1) is listed separately from the ElevenReader CHARTING LOVE edition above. Full runtimes and individual Audible product links for the new releases have not been supplied; playback time remaining is not total runtime.*
+*The Audible edition of Charting Love (Book 1) is listed separately from the ElevenReader CHARTING LOVE edition above. Direct Audible links and ASINs were supplied by the author on November 27, 2026. Live availability and runtimes have not been independently verified; narrator credits are retained from the existing catalogue.*
 
 ## New on Amazon — HOTEL @NYWARE
 
