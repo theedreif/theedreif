@@ -1,5 +1,7 @@
 # Ed Reif | Operational Readiness · Learning Architecture · Decision Science
 
+**Human Capability in an AI-Enabled World**
+
 > **Start here — professional identity:** [Who is Ed Reif? Expertise and public evidence](ABOUT-ED-REIF.md) · [The Ed Reif Field System](FIELD-SYSTEM.md) · [Professional Portfolio](https://edcreates.s3.us-west-1.amazonaws.com/portfolio2026.html).
 >
 > **Specialist project — [Decision Science (Poker Rewires) | Upgrade Your Poker](POKER-REWIRES.md):** 20-second, 60-second and longer poker decision lessons. [Watch the project](https://theedreif.github.io/theedreif/) or [explore its source map](START-HERE.md).
@@ -14,6 +16,26 @@ Ed Reif is an author, operational readiness architect, instructional systems des
 My work sits at the intersection of **operational readiness, learning architecture, judgment under uncertainty, decision science, autonomous systems, and field learning**.
 
 I design learning and decision systems for the point where plans meet reality—when operators have incomplete information, limited time, changing conditions, and consequences attached to the decision.
+
+## Human Capability in an AI-Enabled World
+
+*AI changes what is possible. Human capability determines what is achievable.*
+
+My work connects five pillars: **AI fluency, human judgment, decision science, learning architecture, and operational readiness**. The goal is to move people from access to AI tools toward confident application, responsible judgment and demonstrable performance.
+
+> **Capability is a condition, not an accomplishment.**
+
+| Pillar | Focus |
+|---|---|
+| AI Fluency | From experimentation to capability |
+| Human Judgment | Knowing when to trust, challenge or override AI |
+| Decision Science | Better decisions under uncertainty |
+| Learning Architecture | Designing capability, not just delivering content |
+| Operational Readiness | Demonstrating performance when consequences are real |
+
+**[Human Capability in an AI-Enabled World — The Ed Reif Framework](HUMAN-CAPABILITY.md)** — definition, five pillars, manifesto, practical enterprise AI application, signature article roadmap and links to supporting evidence.
+
+This is the unifying theme of the existing [Ed Reif Field System](FIELD-SYSTEM.md), not a replacement for its Seven Doors.
 
 ## Practical Answer Library — Six New Guides and References
 
