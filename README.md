@@ -24,7 +24,7 @@ I design learning and decision systems for the point where plans meet reality—
 | Outcome | Operational impact | Context |
 |---|---|---|
 | **75% reduction in readiness time** | Air ambulance readiness reduced from 32 to 8 minutes, recovering 24 critical minutes per activation | Raytheon / military aviation |
-| **25% improvement in knowledge retention** | Redesigned technical learning and assessment strategies | Abbott Laboratories |
+| **25% improvement in knowledge retention; 100% participation** | Redesigned and deployed scalable technical learning and assessments for a globally distributed workforce through the SME Radiation Sterilization Development Program for Medical Devices, reducing reliance on costly in-person course deployment | Abbott Laboratories |
 | **$750 per production day saved** | Introduced AI-generated narration, reducing voiceover production costs | Abbott Laboratories |
 | **Approximately 200 certification activities supported** | Architected operator and maintainer readiness curricula | SubSea Craft / autonomous maritime systems |
 | **15+ SCORM-compliant eLearning modules** | Developed technical learning for international military aviation programs | Raytheon |
