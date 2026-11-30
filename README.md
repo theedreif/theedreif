@@ -17,6 +17,21 @@ My work sits at the intersection of **operational readiness, learning architectu
 
 I design learning and decision systems for the point where plans meet reality—when operators have incomplete information, limited time, changing conditions, and consequences attached to the decision.
 
+## Selected Career Impact
+
+**Saving time. Reducing costs. Strengthening safety and mission readiness.**
+
+| Outcome | Operational impact | Context |
+|---|---|---|
+| **75% reduction in readiness time** | Air ambulance readiness reduced from 32 to 8 minutes, recovering 24 critical minutes per activation | Raytheon / military aviation |
+| **25% improvement in knowledge retention** | Redesigned technical learning and assessment strategies | Abbott Laboratories |
+| **$750 per production day saved** | Introduced AI-generated narration, reducing voiceover production costs | Abbott Laboratories |
+| **Approximately 200 certification activities supported** | Architected operator and maintainer readiness curricula | SubSea Craft / autonomous maritime systems |
+| **15+ SCORM-compliant eLearning modules** | Developed technical learning for international military aviation programs | Raytheon |
+| **Flightline safety** | Supported accident prevention through technical communication, procedural compliance and operational training across rotary-wing and fixed-wing aircraft | Afghanistan |
+
+These are career-reported outcomes, not independently audited figures. The air ambulance readiness improvement supports life-critical missions; no specific number of lives saved is claimed. Daily production savings are not extrapolated into an annual total without documented production volume.
+
 ## Human Capability in an AI-Enabled World
 
 *AI changes what is possible. Human capability determines what is achievable.*
