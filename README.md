@@ -28,7 +28,7 @@ I design learning and decision systems for the point where plans meet reality—
 | **$750 per production day saved** | Introduced AI-generated narration, reducing voiceover production costs | Abbott Laboratories |
 | **Approximately 200 certification activities supported** | Architected operator and maintainer readiness curricula | SubSea Craft / autonomous maritime systems |
 | **15+ SCORM-compliant eLearning modules** | Developed technical learning for international military aviation programs | Raytheon |
-| **Flightline safety** | Supported accident prevention through technical communication, procedural compliance and operational training across rotary-wing and fixed-wing aircraft | Afghanistan |
+| **Flightline safety** | Supported accident prevention through technical communication, procedural compliance and operational training across rotary-wing and fixed-wing aircraft. Supported U.S. Army Training and Doctrine Command (TRADOC) and Afghan National Army Special Operations Command (ANASOC) training at Camp Morehead FOB and Hamid Karzai International Airport (HKIA) HQ. | Afghanistan |
 
 These are career-reported outcomes, not independently audited figures. The air ambulance readiness improvement supports life-critical missions; no specific number of lives saved is claimed. Daily production savings are not extrapolated into an annual total without documented production volume.
 
