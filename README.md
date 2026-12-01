@@ -2,6 +2,8 @@
 
 **Human Capability in an AI-Enabled World**
 
+[Explore the public five-pillar framework and five signature articles](https://theedreif.github.io/theedreif/human-capability/)
+
 > **Start here — professional identity:** [Who is Ed Reif? Expertise and public evidence](ABOUT-ED-REIF.md) · [The Ed Reif Field System](FIELD-SYSTEM.md) · [Professional Portfolio](https://edcreates.s3.us-west-1.amazonaws.com/portfolio2026.html).
 >
 > **Specialist project — [Decision Science (Poker Rewires) | Upgrade Your Poker](POKER-REWIRES.md):** 20-second, 60-second and longer poker decision lessons. [Watch the project](https://theedreif.github.io/theedreif/) or [explore its source map](START-HERE.md).
@@ -48,7 +50,7 @@ My work connects five pillars: **AI fluency, human judgment, decision science, l
 | Learning Architecture | Designing capability, not just delivering content |
 | Operational Readiness | Demonstrating performance when consequences are real |
 
-**[Human Capability in an AI-Enabled World — The Ed Reif Framework](HUMAN-CAPABILITY.md)** — definition, five pillars, manifesto, practical enterprise AI application, signature article roadmap and links to supporting evidence.
+**[Human Capability in an AI-Enabled World — The Ed Reif Framework](HUMAN-CAPABILITY.md)** — definition, five pillars, manifesto, practical enterprise AI application, five published signature articles and links to supporting evidence.
 
 This is the unifying theme of the existing [Ed Reif Field System](FIELD-SYSTEM.md), not a replacement for its Seven Doors.
 

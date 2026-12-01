@@ -4,7 +4,7 @@
 
 *AI changes what is possible. Human capability determines what is achievable.*
 
-**Author:** Ed Reif | Published: 29 November 2026 | Version 1.0
+**Author:** Ed Reif | Published: 29 November 2026 | Version 1.1 (updated 1 December 2026)
 
 ## What is human capability in an AI-enabled world?
 
@@ -46,12 +46,21 @@ The future belongs not simply to people who use AI, but to people who know how t
 
 A role-based learning journey should start with real tasks and approved tools, identify data-handling and risk constraints, provide deliberate practice with both correct and flawed AI outputs, and assess whether learners can achieve the required performance standard and explain their decisions. Course completion alone is not evidence of readiness.
 
-## Signature article roadmap
+## Published signature articles
+
+[Public HTML framework](https://theedreif.github.io/theedreif/human-capability/)
+
+- [What Is Human Capability in an AI-Enabled World?](https://theedreif.github.io/theedreif/human-capability/what-is-human-capability/)
+- [AI Literacy vs AI Fluency vs AI Capability](https://theedreif.github.io/theedreif/human-capability/ai-literacy-fluency-capability/)
+- [How to Measure Enterprise AI Readiness](https://theedreif.github.io/theedreif/human-capability/measure-enterprise-ai-readiness/)
+- [Why Human Judgment Matters More in the Age of AI](https://theedreif.github.io/theedreif/human-capability/human-judgment-ai/)
+- [How to Design Learning That Survives the Field](https://theedreif.github.io/theedreif/human-capability/learning-that-survives-the-field/)
+
+## Additional article roadmap
 
 The following are planned topics, not claims of already published articles:
 
 1. Capability Is a Condition, Not an Accomplishment
-2. What Is Human Capability in an AI-Enabled World?
 3. AI Fluency Is Not Prompt Engineering
 4. The Architecture of Human-AI Judgment
 5. Why Course Completion Is Not Evidence of Capability
@@ -68,6 +77,6 @@ This framework is an independently authored synthesis of the existing [Ed Reif F
 - [EdReif.com](https://www.edreif.com/)
 - [AI Citation Tracker](AI-CITATION-TRACKER.md)
 
-Suggested citation: Reif, E. (2026). *Human Capability in an AI-Enabled World: The Ed Reif Framework* (v1.0). https://github.com/theedreif/theedreif/blob/main/HUMAN-CAPABILITY.md
+Suggested citation: Reif, E. (2026). *Human Capability in an AI-Enabled World: The Ed Reif Framework* (v1.1). https://github.com/theedreif/theedreif/blob/main/HUMAN-CAPABILITY.md
 
 [Return to profile](README.md)

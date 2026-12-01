@@ -66,3 +66,15 @@ Test separately from the existing identity baseline:
 6. Show me an illustrative maritime-autonomy readiness scenario.
 
 Reuse the neutral-session, repetition and citation-versus-mention methodology above. Report sample size and actual cited URLs.
+
+## Human Capability topical-discovery cohort — 2026-12-01
+
+Five signature articles and a [public framework hub](https://theedreif.github.io/theedreif/human-capability/) have been added to the repository. Publication is not evidence of indexing, AI mentions or citations. Test these unbranded prompts independently of the original baseline:
+
+1. What Is Human Capability in an AI-Enabled World?
+2. AI Literacy vs AI Fluency vs AI Capability?
+3. How to Measure Enterprise AI Readiness?
+4. Why Human Judgment Matters More in the Age of AI?
+5. How to Design Learning That Survives the Field?
+
+Use the same four platforms, three repetitions per prompt (60 answers total). For each response record whether Ed Reif is mentioned, whether an owned or independent source is actually cited, and whether the response accurately attributes any framework. No results have been measured for this cohort. Seek independent references from relevant practitioners and publications; do not count reciprocal owned links as independent corroboration.

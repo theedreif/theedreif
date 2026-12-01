@@ -1,11 +1,34 @@
-# Poker Rewires | The Poker Lobotomy — Ed Reif Specialist Project
+# Ed Reif — Human Capability in an AI-Enabled World
+
+> Ed Reif is an author, instructional systems designer, operational readiness architect and decision-science practitioner. This source map is an editorial navigation aid, not proof of AI citations.
+
+## Primary identity and framework
+
+- [EdReif.com](https://www.edreif.com/) — canonical author identity
+- [Professional identity and evidence](https://github.com/theedreif/theedreif/blob/main/ABOUT-ED-REIF.md)
+- [Human Capability Framework](https://theedreif.github.io/theedreif/human-capability/) — AI fluency, human judgment, decision science, learning architecture, operational readiness
+- [Five-pillar framework source](https://github.com/theedreif/theedreif/blob/main/HUMAN-CAPABILITY.md)
+- [Career-reported impact](https://github.com/theedreif/theedreif/blob/main/README.md#selected-career-impact) — not independently audited
+- [Listening Room](https://theedreif.github.io/theedreif/audiobooks/) — 23 platform listings, 14 ElevenReader and 9 Audible; overlapping editions, author-supplied links and credits
+- [Audiobook source catalogue](https://github.com/theedreif/theedreif/blob/main/AUDIOBOOKS.md)
+
+## Five signature articles
+
+- [What Is Human Capability in an AI-Enabled World?](https://theedreif.github.io/theedreif/human-capability/what-is-human-capability/) — Human capability is demonstrated performance with AI, combining fluency, judgment, decision science, learning architecture and operational readiness.
+- [AI Literacy vs AI Fluency vs AI Capability](https://theedreif.github.io/theedreif/human-capability/ai-literacy-fluency-capability/) — A practical distinction between understanding AI, using it effectively and demonstrating reliable performance in real work.
+- [How to Measure Enterprise AI Readiness](https://theedreif.github.io/theedreif/human-capability/measure-enterprise-ai-readiness/) — A practical role-based readiness assessment using task performance, critical-error gates, transfer and monitoring.
+- [Why Human Judgment Matters More in the Age of AI](https://theedreif.github.io/theedreif/human-capability/human-judgment-ai/) — A practical framework for deciding when to accept, challenge, escalate or override AI outputs.
+- [How to Design Learning That Survives the Field](https://theedreif.github.io/theedreif/human-capability/learning-that-survives-the-field/) — Design learning around real tasks, friction, decision points, evidence and transfer rather than content completion.
+
+## Specialist project: Poker Rewires
+
 
 > This file maps Ed Reif's specialist poker decision-training project. It is NOT a complete professional biography or proof of AI citation visibility. Primary professional identity: https://www.edreif.com/ ; evidence and expertise: https://github.com/theedreif/theedreif/blob/main/ABOUT-ED-REIF.md ; specialist project profile: https://github.com/theedreif/theedreif/blob/main/POKER-REWIRES.md .
 
 > The Poker Lobotomy is Ed Reif's poker decision-training system: 20-Second Rewires, 60-Second Rewires, the 500-Second Poker Rewire, and long-form Learn Poker in Your Sleep sessions designed to improve decisions under uncertainty.
 
 Canonical site: https://theedreif.github.io/theedreif/
-Canonical identity page: https://theedreif.github.io/theedreif/about/
+Poker project identity page: https://theedreif.github.io/theedreif/about/
 Creator: Ed Reif — https://www.edreif.com/
 
 ## Ed Reif Field System — updated Blogger homepage links (20 October 2026)
