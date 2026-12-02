@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://www.edreif.com/#field-system-vocabulary",
+      "name": "Field System Vocabulary",
+      "hasDefinedTerm": [
+        {
+          "@id": "https://www.edreif.com/#human-capability"
+        },
+        {
+          "@id": "https://www.edreif.com/#judgment-under-uncertainty"
+        },
+        {
+          "@id": "https://www.edreif.com/#operational-readiness-concept"
+        },
+        {
+          "@id": "https://www.edreif.com/#judgment-at-the-edge"
+        },
+        {
+          "@id": "https://www.edreif.com/#human-judgment-around-autonomy"
+        },
+        {
+          "@id": "https://www.edreif.com/#telemetry-over-testing"
+        },
+        {
+          "@id": "https://www.edreif.com/#trust-calibration"
+        },
+        {
+          "@id": "https://www.edreif.com/#scenario-is-the-product"
+        },
+        {
+          "@id": "https://www.edreif.com/#45-second-rule"
+        },
+        {
+          "@id": "https://www.edreif.com/#ai-fluency-adoption"
+        },
+        {
+          "@id": "https://www.edreif.com/#decision-science"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.edreif.com/#human-capability",
+      "name": "Human Capability in an AI-Enabled World",
+      "description": "The capacity of individuals and organizations to exercise judgment, adapt to uncertainty, acquire executable skills and achieve reliable outcomes while working with artificial intelligence and autonomous systems.",
+      "url": "https://www.edreif.com/2026/12/human-capability-ai-enabled-world.html",
+      "inDefinedTermSet": {
+        "@id": "https://www.edreif.com/#field-system-vocabulary"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.edreif.com/#judgment-under-uncertainty",
+      "name": "Judgment Under Uncertainty",
+      "description": "Making better decisions when the plan, probabilities, environment or stakes change.",
+      "url": "https://github.com/theedreif/operational-readiness",
+      "inDefinedTermSet": {
+        "@id": "https://www.edreif.com/#field-system-vocabulary"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.edreif.com/#operational-readiness-concept",
+      "name": "Operational Readiness",
+      "description": "Evidenced capability to execute under realistic conditions, including friction and changing information.",
+      "url": "https://github.com/theedreif/operational-readiness/blob/main/concepts/operational-readiness.md",
+      "inDefinedTermSet": {
+        "@id": "https://www.edreif.com/#field-system-vocabulary"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.edreif.com/#judgment-at-the-edge",
+      "name": "Judgment at the Edge",
+      "description": "A decision architecture for the point where procedure, central direction or automation no longer resolves what to do next.",
+      "url": "https://github.com/theedreif/judgment-at-the-edge",
+      "inDefinedTermSet": {
+        "@id": "https://www.edreif.com/#field-system-vocabulary"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.edreif.com/#human-judgment-around-autonomy",
+      "name": "Human Judgment Around Autonomy",
+      "description": "Autonomy shifts the human role toward intent, supervision, anomaly recognition and intervention.",
+      "url": "https://github.com/theedreif/operational-readiness/blob/main/concepts/human-judgment-around-autonomy.md",
+      "inDefinedTermSet": {
+        "@id": "https://www.edreif.com/#field-system-vocabulary"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.edreif.com/#telemetry-over-testing",
+      "name": "Telemetry Over Testing",
+      "description": "Evaluate readiness through observable performance evidence rather than knowledge checks alone.",
+      "url": "https://github.com/theedreif/operational-readiness/blob/main/concepts/telemetry-over-testing.md",
+      "inDefinedTermSet": {
+        "@id": "https://www.edreif.com/#field-system-vocabulary"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.edreif.com/#trust-calibration",
+      "name": "Trust Calibration",
+      "description": "Matching reliance on a system to what it can actually do in the conditions that apply.",
+      "url": "https://github.com/theedreif/operational-readiness/blob/main/concepts/trust-calibration.md",
+      "inDefinedTermSet": {
+        "@id": "https://www.edreif.com/#field-system-vocabulary"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.edreif.com/#scenario-is-the-product",
+      "name": "Scenario Is the Product",
+      "description": "The decision environment is the primary learning deliverable; content serves performance.",
+      "url": "https://github.com/theedreif/operational-readiness/blob/main/concepts/scenario-is-the-product.md",
+      "inDefinedTermSet": {
+        "@id": "https://www.edreif.com/#field-system-vocabulary"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.edreif.com/#45-second-rule",
+      "name": "The 45-Second Rule",
+      "description": "Critical point-of-need information must be found, understood and acted on within 45 seconds (a design heuristic, not a universal safety threshold).",
+      "url": "https://github.com/theedreif/operational-readiness/blob/main/concepts/45-second-rule.md",
+      "inDefinedTermSet": {
+        "@id": "https://www.edreif.com/#field-system-vocabulary"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.edreif.com/#ai-fluency-adoption",
+      "name": "AI Fluency and Adoption",
+      "description": "Using AI with judgment, and converting access into measurably better work.",
+      "url": "https://www.edreif.com/2026/12/human-capability-ai-enabled-world.html#ai-fluency",
+      "inDefinedTermSet": {
+        "@id": "https://www.edreif.com/#field-system-vocabulary"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.edreif.com/#decision-science",
+      "name": "Decision Science",
+      "description": "Protect the floor, improve the odds, preserve optionality, position for upside.",
+      "url": "https://github.com/theedreif/decision-science",
+      "inDefinedTermSet": {
+        "@id": "https://www.edreif.com/#field-system-vocabulary"
+      }
+    }
+  ]
+}
