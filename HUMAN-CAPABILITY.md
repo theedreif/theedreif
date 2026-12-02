@@ -4,11 +4,13 @@
 
 *AI changes what is possible. Human capability determines what is achievable.*
 
-**Author:** Ed Reif | Published: 29 November 2026 | Version 1.1 (updated 1 December 2026)
+**Author:** Ed Reif | Published: 29 November 2026 | Version 1.2 (updated 2 December 2026)
 
 ## What is human capability in an AI-enabled world?
 
-Human capability is the demonstrated ability to use, question, verify and appropriately override AI-assisted outputs to achieve a defined outcome under real-world conditions. It combines knowledge, skills, judgment, responsible action and evidence of performance.
+Human capability in an AI-enabled world is the capacity of individuals and organizations to exercise judgment, adapt to uncertainty, acquire executable skills and achieve reliable outcomes while working with artificial intelligence and autonomous systems.
+
+[Canonical cornerstone article](https://www.edreif.com/2026/12/human-capability-ai-enabled-world.html) · [V3 vocabulary and reference map](HUMAN-CAPABILITY-V3.md).
 
 ## The five pillars
 
@@ -77,6 +79,6 @@ This framework is an independently authored synthesis of the existing [Ed Reif F
 - [EdReif.com](https://www.edreif.com/)
 - [AI Citation Tracker](AI-CITATION-TRACKER.md)
 
-Suggested citation: Reif, E. (2026). *Human Capability in an AI-Enabled World: The Ed Reif Framework* (v1.1). https://github.com/theedreif/theedreif/blob/main/HUMAN-CAPABILITY.md
+Suggested citation: Reif, E. (2026). *Human Capability in an AI-Enabled World: The Ed Reif Framework* (v1.2). https://github.com/theedreif/theedreif/blob/main/HUMAN-CAPABILITY.md
 
 [Return to profile](README.md)
