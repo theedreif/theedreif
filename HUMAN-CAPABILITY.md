@@ -10,7 +10,7 @@
 
 Human capability in an AI-enabled world is the capacity of individuals and organizations to exercise judgment, adapt to uncertainty, acquire executable skills and achieve reliable outcomes while working with artificial intelligence and autonomous systems.
 
-[Canonical cornerstone article](https://www.edreif.com/2026/12/human-capability-ai-enabled-world.html) · [V3 vocabulary and reference map](HUMAN-CAPABILITY-V3.md).
+[Canonical cornerstone article](https://www.edreif.com/2026/12/human-capability-ai-enabled-world.html) · [Full EK cornerstone on GitHub Pages](https://theedreif.github.io/theedreif/human-capability/cornerstone/) · [V3 vocabulary and reference map](HUMAN-CAPABILITY-V3.md).
 
 ## The five pillars
 
