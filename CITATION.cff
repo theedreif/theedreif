@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite the author and the relevant source document."
+title: "Ed Reif Field System: Human Capability in an AI-Enabled World"
+authors:
+  - family-names: Reif
+    given-names: Ed
+url: "https://www.edreif.com/"
+repository-code: "https://github.com/theedreif/theedreif"
+type: software
