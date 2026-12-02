@@ -2,7 +2,7 @@
 
 **Human Capability in an AI-Enabled World**
 
-[Canonical cornerstone article](https://www.edreif.com/2026/12/human-capability-ai-enabled-world.html) · [Field System vocabulary and five questions](HUMAN-CAPABILITY-V3.md)
+[Canonical cornerstone article](https://www.edreif.com/2026/12/human-capability-ai-enabled-world.html) · [Full EK cornerstone on GitHub Pages](https://theedreif.github.io/theedreif/human-capability/cornerstone/) · [Field System vocabulary and five questions](HUMAN-CAPABILITY-V3.md)
 
 [Explore the public five-pillar framework and five signature articles](https://theedreif.github.io/theedreif/human-capability/)
 
