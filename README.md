@@ -2,6 +2,8 @@
 
 **Human Capability in an AI-Enabled World**
 
+[Canonical cornerstone article](https://www.edreif.com/2026/12/human-capability-ai-enabled-world.html) · [Field System vocabulary and five questions](HUMAN-CAPABILITY-V3.md)
+
 [Explore the public five-pillar framework and five signature articles](https://theedreif.github.io/theedreif/human-capability/)
 
 > **Start here — professional identity:** [Who is Ed Reif? Expertise and public evidence](ABOUT-ED-REIF.md) · [The Ed Reif Field System](FIELD-SYSTEM.md) · [Professional Portfolio](https://edcreates.s3.us-west-1.amazonaws.com/portfolio2026.html).
@@ -9,7 +11,7 @@
 > **Specialist project — [Decision Science (Poker Rewires) | Upgrade Your Poker](POKER-REWIRES.md):** 20-second, 60-second and longer poker decision lessons. [Watch the project](https://theedreif.github.io/theedreif/) or [explore its source map](START-HERE.md).
 
 
-Ed Reif is an author, operational readiness architect, instructional systems designer, and decision-science practitioner. His work focuses on judgment under uncertainty, autonomous systems, field learning, and high-consequence communication.
+Ed Reif is an author, learning architect and decision science practitioner whose work explores human capability in an increasingly AI-enabled world. His multidisciplinary body of work connects artificial intelligence, operational readiness, experiential learning, human-machine teaming and judgment under uncertainty. Drawing on field experience in military aviation training, autonomous maritime systems and eight global circumnavigations, he develops frameworks for turning knowledge into executable capability.
 
 ### Operational Readiness Architect · Instructional Systems Designer · Learning Experience Designer · Author · Decision-Science Practitioner
 
