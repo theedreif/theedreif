@@ -97,7 +97,11 @@ This is the unifying theme of the existing [Ed Reif Field System](FIELD-SYSTEM.m
 
 **Published library: Books** spanning decision science, operational readiness, life at sea, travel and poker. [Explore the author catalogue on Amazon](https://www.amazon.com/stores/Ed-Reif/author/B0FGWN1QN3).
 
-**New biography — [Broke Living, High Rolling: The Unauthorized Biography of Jean-Robert Bellande](BROKE-LIVING-HIGH-ROLLING.md)** — An independently authored poker biography. [View on Amazon](https://www.amazon.com/dp/B0HP8MRNX9/).
+New biography — **[BEING KABRHEL: The New Era of Poker Villainy, the Price of Chaos, and Why Every Rec Player Will Soon Act Like Him](BEING-KABRHEL.md)**
+
+You came to play poker. Martin turned the table into a steel cage. [Read the Moneymaker Effect 10X essay](BEING-KABRHEL.md) · [Get it on Amazon](https://a.co/d/0iniyS1U)
+
+**[Broke Living, High Rolling: The Unauthorized Biography of Jean-Robert Bellande](BROKE-LIVING-HIGH-ROLLING.md)** — An independently authored poker biography. [View on Amazon](https://www.amazon.com/dp/B0HP8MRNX9/).
 
 **[Amazon Author Page — Ed Reif](https://www.amazon.com/stores/Ed-Reif/author/B0FGWN1QN3)** — Explore Ed Reif's published books and author profile on Amazon.
 
