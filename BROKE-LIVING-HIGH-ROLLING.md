@@ -77,6 +77,14 @@ A high-stakes river decision, a breadstick, and a fold became an unforgettable t
 
 *Unauthorized biography. No authorization or endorsement by Dan Cates is implied.*
 
+### New biography — BEING KABRHEL
+
+**[BEING KABRHEL: The New Era of Poker Villainy, the Price of Chaos, and Why Every Rec Player Will Soon Act Like Him](BEING-KABRHEL.md)**
+
+When does a player stop trying to win the pot and start trying to punish Martin Kabrhel? Ed Reif explores the cost of getting even and what happens when recreational players copy Kabrhel’s table talk.
+
+[Read the Moneymaker Effect 10X essay](BEING-KABRHEL.md) · [Get it on Amazon](https://a.co/d/0iniyS1U)
+
 ### In the Ed Reif publishing network
 
 - [Ed Reif — author and professional identity](https://www.edreif.com/)
